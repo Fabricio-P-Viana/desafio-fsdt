@@ -1,7 +1,7 @@
 # Desafio FSDT
 
-Integrantes do grupo:
-- Lucas de Souza Almada
-- Vincenzo Rivelli Filho
-- Fabrício P. Viana
-- Mell Peçanha
+Integrantes do grupo: RM:
+- Lucas de Souza Almada RM:
+- Vincenzo Rivelli Filho RM: 369836
+- Fabrício P. Viana RM: 369372
+- Mell Peçanha RM: 369399
